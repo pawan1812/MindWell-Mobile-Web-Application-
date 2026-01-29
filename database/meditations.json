@@ -1,0 +1,290 @@
+[
+    {
+        "title": "Morning Calm Awakening",
+        "description": "Start your day with peaceful ambient sounds to awaken refreshed and centered. Perfect for establishing a positive morning routine.",
+        "duration": 10,
+        "audioUrl": "https://cdn.freesound.org/previews/789/789318_16936704-hq.mp3",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=400",
+        "category": "morning",
+        "difficulty": "beginner",
+        "tags": [
+            "morning",
+            "mindfulness",
+            "calm"
+        ],
+        "instructor": {
+            "name": "Mindful Living Team",
+            "bio": "Certified meditation instructors"
+        },
+        "isFeatured": true,
+        "isActive": true,
+        "viewCount": 1250,
+        "completionCount": 890,
+        "averageRating": 4.8,
+        "totalRatings": 156
+    },
+    {
+        "title": "Deep Breathing Exercise",
+        "description": "Learn the 4-7-8 breathing technique with calming background music. This practice helps reduce anxiety and promotes relaxation.",
+        "duration": 5,
+        "audioUrl": "https://cdn.freesound.org/previews/843/843386_1648170-hq.mp3",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1518241353330-0f7941c2d9b5?w=400",
+        "category": "breathing",
+        "difficulty": "beginner",
+        "tags": [
+            "breathing",
+            "stress",
+            "quick"
+        ],
+        "instructor": {
+            "name": "Dr. Sarah Chen",
+            "bio": "Licensed psychologist"
+        },
+        "isFeatured": true,
+        "isActive": true,
+        "viewCount": 980,
+        "completionCount": 720,
+        "averageRating": 4.9,
+        "totalRatings": 134
+    },
+    {
+        "title": "Peaceful Sleep Journey",
+        "description": "Drift into deep, restorative sleep with this gentle meditation featuring soft nature sounds and calming guidance.",
+        "duration": 20,
+        "audioUrl": "https://cdn.freesound.org/previews/842/842655_1648170-hq.mp3",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1511295742362-92c96b1cf484?w=400",
+        "category": "sleep",
+        "difficulty": "beginner",
+        "tags": [
+            "sleep",
+            "relaxation",
+            "evening"
+        ],
+        "instructor": {
+            "name": "Mindful Living Team",
+            "bio": "Certified meditation instructors"
+        },
+        "isFeatured": true,
+        "isActive": true,
+        "viewCount": 3450,
+        "completionCount": 2890,
+        "averageRating": 4.7,
+        "totalRatings": 412
+    },
+    {
+        "title": "Anxiety Relief Meditation",
+        "description": "Calm your anxious thoughts with this specialized meditation using grounding techniques and peaceful ambient sounds.",
+        "duration": 12,
+        "audioUrl": "https://cdn.freesound.org/previews/789/789318_16936704-hq.mp3",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=400",
+        "category": "anxiety",
+        "difficulty": "beginner",
+        "tags": [
+            "anxiety",
+            "calm",
+            "healing"
+        ],
+        "instructor": {
+            "name": "Dr. Sarah Chen",
+            "bio": "Licensed psychologist"
+        },
+        "isFeatured": true,
+        "isActive": true,
+        "viewCount": 2890,
+        "completionCount": 2150,
+        "averageRating": 4.8,
+        "totalRatings": 367
+    },
+    {
+        "title": "Focus & Concentration",
+        "description": "Enhance your mental clarity and focus with this meditation designed for work or study.",
+        "duration": 25,
+        "audioUrl": "https://cdn.freesound.org/previews/843/843386_1648170-hq.mp3",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=400",
+        "category": "focus",
+        "difficulty": "intermediate",
+        "tags": [
+            "focus",
+            "productivity",
+            "concentration"
+        ],
+        "instructor": {
+            "name": "Michael Torres",
+            "bio": "Productivity coach"
+        },
+        "isFeatured": false,
+        "isActive": true,
+        "viewCount": 1560,
+        "completionCount": 890,
+        "averageRating": 4.6,
+        "totalRatings": 189
+    },
+    {
+        "title": "Mindfulness Body Scan",
+        "description": "A guided progressive relaxation through your entire body. Release tension and develop awareness.",
+        "duration": 15,
+        "audioUrl": "https://cdn.freesound.org/previews/842/842655_1648170-hq.mp3",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400",
+        "category": "body-scan",
+        "difficulty": "intermediate",
+        "tags": [
+            "body-scan",
+            "relaxation",
+            "tension-release"
+        ],
+        "instructor": {
+            "name": "Emma Williams",
+            "bio": "Mindfulness coach"
+        },
+        "isFeatured": false,
+        "isActive": true,
+        "viewCount": 1230,
+        "completionCount": 850,
+        "averageRating": 4.7,
+        "totalRatings": 145
+    },
+    {
+        "title": "Stress Relief Nature Sounds",
+        "description": "Immerse yourself in the healing sounds of nature - flowing water, birds, and gentle wind.",
+        "duration": 15,
+        "audioUrl": "https://cdn.freesound.org/previews/842/842999_1648170-hq.mp3",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400",
+        "category": "stress-relief",
+        "difficulty": "beginner",
+        "tags": [
+            "nature",
+            "calm",
+            "stress"
+        ],
+        "instructor": {
+            "name": "Nature Sounds Collection",
+            "bio": "Premium nature recordings"
+        },
+        "isFeatured": true,
+        "isActive": true,
+        "viewCount": 4230,
+        "completionCount": 3560,
+        "averageRating": 4.9,
+        "totalRatings": 521
+    },
+    {
+        "title": "Gratitude Meditation",
+        "description": "Cultivate an attitude of gratitude with this heart-centered meditation. Reflect on positive aspects of life.",
+        "duration": 10,
+        "audioUrl": "https://cdn.freesound.org/previews/789/789318_16936704-hq.mp3",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400",
+        "category": "gratitude",
+        "difficulty": "beginner",
+        "tags": [
+            "gratitude",
+            "positivity",
+            "well-being"
+        ],
+        "instructor": {
+            "name": "Emma Williams",
+            "bio": "Mindfulness coach"
+        },
+        "isFeatured": false,
+        "isActive": true,
+        "viewCount": 1890,
+        "completionCount": 1450,
+        "averageRating": 4.8,
+        "totalRatings": 234
+    },
+    {
+        "title": "Evening Wind Down",
+        "description": "Transition from a busy day to peaceful evening with this calming meditation.",
+        "duration": 15,
+        "audioUrl": "https://cdn.freesound.org/previews/842/842655_1648170-hq.mp3",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1507400492013-162706c8c05e?w=400",
+        "category": "evening",
+        "difficulty": "beginner",
+        "tags": [
+            "evening",
+            "relaxation",
+            "calm"
+        ],
+        "instructor": {
+            "name": "Mindful Living Team",
+            "bio": "Certified instructors"
+        },
+        "isFeatured": false,
+        "isActive": true,
+        "viewCount": 2340,
+        "completionCount": 1890,
+        "averageRating": 4.7,
+        "totalRatings": 298
+    },
+    {
+        "title": "Ocean Waves Relaxation",
+        "description": "Let the rhythmic sound of ocean waves wash away your worries. A timeless meditation for deep relaxation.",
+        "duration": 20,
+        "audioUrl": "https://cdn.freesound.org/previews/843/843386_1648170-hq.mp3",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1505142468610-359e7d316be0?w=400",
+        "category": "mindfulness",
+        "difficulty": "beginner",
+        "tags": [
+            "ocean",
+            "waves",
+            "nature"
+        ],
+        "instructor": {
+            "name": "Nature Sounds Collection",
+            "bio": "Premium nature recordings"
+        },
+        "isFeatured": true,
+        "isActive": true,
+        "viewCount": 5670,
+        "completionCount": 4890,
+        "averageRating": 4.9,
+        "totalRatings": 678
+    },
+    {
+        "title": "Zen Garden Meditation",
+        "description": "Transport yourself to a peaceful Japanese zen garden with gentle bells and flowing water.",
+        "duration": 18,
+        "audioUrl": "https://cdn.freesound.org/previews/842/842999_1648170-hq.mp3",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1464822759844-d150ec6e9cf9?w=400",
+        "category": "mindfulness",
+        "difficulty": "intermediate",
+        "tags": [
+            "zen",
+            "peaceful",
+            "awareness"
+        ],
+        "instructor": {
+            "name": "Michael Torres",
+            "bio": "Zen meditation practitioner"
+        },
+        "isFeatured": false,
+        "isActive": true,
+        "viewCount": 1890,
+        "completionCount": 1340,
+        "averageRating": 4.8,
+        "totalRatings": 212
+    },
+    {
+        "title": "Self-Compassion Practice",
+        "description": "Learn to be kind to yourself with this loving-kindness meditation. Develop self-compassion and inner peace.",
+        "duration": 12,
+        "audioUrl": "https://cdn.freesound.org/previews/789/789318_16936704-hq.mp3",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=400",
+        "category": "mindfulness",
+        "difficulty": "intermediate",
+        "tags": [
+            "self-love",
+            "compassion",
+            "kindness"
+        ],
+        "instructor": {
+            "name": "Dr. Sarah Chen",
+            "bio": "Self-compassion therapy specialist"
+        },
+        "isFeatured": false,
+        "isActive": true,
+        "viewCount": 1560,
+        "completionCount": 1120,
+        "averageRating": 4.9,
+        "totalRatings": 189
+    }
+]

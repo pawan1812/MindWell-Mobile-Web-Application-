@@ -1,0 +1,242 @@
+[
+    {
+        "name": "Admin User",
+        "email": "admin@mentalhealthapp.com",
+        "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+        "role": "admin",
+        "isActive": true,
+        "profileCompleted": true,
+        "createdAt": {
+            "$date": "2024-01-01T00:00:00.000Z"
+        },
+        "preferences": {
+            "notifications": true,
+            "theme": "dark",
+            "reminderTime": "09:00"
+        }
+    },
+    {
+        "name": "Super Admin",
+        "email": "superadmin@mentalhealthapp.com",
+        "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+        "role": "admin",
+        "isActive": true,
+        "profileCompleted": true,
+        "createdAt": {
+            "$date": "2024-01-01T00:00:00.000Z"
+        },
+        "preferences": {
+            "notifications": true,
+            "theme": "dark",
+            "reminderTime": "08:00"
+        }
+    },
+    {
+        "name": "Content Manager",
+        "email": "content@mentalhealthapp.com",
+        "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+        "role": "admin",
+        "isActive": true,
+        "profileCompleted": true,
+        "createdAt": {
+            "$date": "2024-02-15T00:00:00.000Z"
+        },
+        "preferences": {
+            "notifications": true,
+            "theme": "light",
+            "reminderTime": "10:00"
+        }
+    },
+    {
+        "name": "John Doe",
+        "email": "user@example.com",
+        "password": "$2a$10$LGMp8A0.kz5LS3o7EXb0g.q8RfLpqZ3l4FXVz5o3EXQwq8mZl2X2y",
+        "role": "user",
+        "isActive": true,
+        "profileCompleted": true,
+        "createdAt": {
+            "$date": "2024-01-15T00:00:00.000Z"
+        },
+        "preferences": {
+            "notifications": true,
+            "theme": "system",
+            "reminderTime": "08:00"
+        }
+    },
+    {
+        "name": "Sarah Johnson",
+        "email": "sarah@example.com",
+        "password": "$2a$10$LGMp8A0.kz5LS3o7EXb0g.q8RfLpqZ3l4FXVz5o3EXQwq8mZl2X2y",
+        "role": "user",
+        "isActive": true,
+        "profileCompleted": true,
+        "createdAt": {
+            "$date": "2024-02-01T00:00:00.000Z"
+        },
+        "preferences": {
+            "notifications": true,
+            "theme": "dark",
+            "reminderTime": "07:00"
+        }
+    },
+    {
+        "name": "Michael Chen",
+        "email": "michael@example.com",
+        "password": "$2a$10$LGMp8A0.kz5LS3o7EXb0g.q8RfLpqZ3l4FXVz5o3EXQwq8mZl2X2y",
+        "role": "user",
+        "isActive": true,
+        "profileCompleted": true,
+        "createdAt": {
+            "$date": "2024-02-10T00:00:00.000Z"
+        },
+        "preferences": {
+            "notifications": false,
+            "theme": "light",
+            "reminderTime": "09:30"
+        }
+    },
+    {
+        "name": "Emily Watson",
+        "email": "emily@example.com",
+        "password": "$2a$10$LGMp8A0.kz5LS3o7EXb0g.q8RfLpqZ3l4FXVz5o3EXQwq8mZl2X2y",
+        "role": "user",
+        "isActive": true,
+        "profileCompleted": true,
+        "createdAt": {
+            "$date": "2024-02-20T00:00:00.000Z"
+        },
+        "preferences": {
+            "notifications": true,
+            "theme": "dark",
+            "reminderTime": "06:00"
+        }
+    },
+    {
+        "name": "David Kim",
+        "email": "david@example.com",
+        "password": "$2a$10$LGMp8A0.kz5LS3o7EXb0g.q8RfLpqZ3l4FXVz5o3EXQwq8mZl2X2y",
+        "role": "user",
+        "isActive": true,
+        "profileCompleted": false,
+        "createdAt": {
+            "$date": "2024-03-01T00:00:00.000Z"
+        },
+        "preferences": {
+            "notifications": true,
+            "theme": "system",
+            "reminderTime": "08:00"
+        }
+    },
+    {
+        "name": "Amanda Rodriguez",
+        "email": "amanda@example.com",
+        "password": "$2a$10$LGMp8A0.kz5LS3o7EXb0g.q8RfLpqZ3l4FXVz5o3EXQwq8mZl2X2y",
+        "role": "user",
+        "isActive": true,
+        "profileCompleted": true,
+        "createdAt": {
+            "$date": "2024-03-05T00:00:00.000Z"
+        },
+        "preferences": {
+            "notifications": true,
+            "theme": "dark",
+            "reminderTime": "21:00"
+        }
+    },
+    {
+        "name": "James Wilson",
+        "email": "james@example.com",
+        "password": "$2a$10$LGMp8A0.kz5LS3o7EXb0g.q8RfLpqZ3l4FXVz5o3EXQwq8mZl2X2y",
+        "role": "user",
+        "isActive": false,
+        "profileCompleted": true,
+        "createdAt": {
+            "$date": "2024-03-10T00:00:00.000Z"
+        },
+        "preferences": {
+            "notifications": false,
+            "theme": "light",
+            "reminderTime": "10:00"
+        }
+    },
+    {
+        "name": "Lisa Thompson",
+        "email": "lisa@example.com",
+        "password": "$2a$10$LGMp8A0.kz5LS3o7EXb0g.q8RfLpqZ3l4FXVz5o3EXQwq8mZl2X2y",
+        "role": "user",
+        "isActive": true,
+        "profileCompleted": true,
+        "createdAt": {
+            "$date": "2024-03-15T00:00:00.000Z"
+        },
+        "preferences": {
+            "notifications": true,
+            "theme": "dark",
+            "reminderTime": "07:30"
+        }
+    },
+    {
+        "name": "Robert Martinez",
+        "email": "robert@example.com",
+        "password": "$2a$10$LGMp8A0.kz5LS3o7EXb0g.q8RfLpqZ3l4FXVz5o3EXQwq8mZl2X2y",
+        "role": "user",
+        "isActive": true,
+        "profileCompleted": true,
+        "createdAt": {
+            "$date": "2024-03-20T00:00:00.000Z"
+        },
+        "preferences": {
+            "notifications": true,
+            "theme": "dark",
+            "reminderTime": "08:00"
+        }
+    },
+    {
+        "name": "Jennifer Lee",
+        "email": "jennifer@example.com",
+        "password": "$2a$10$LGMp8A0.kz5LS3o7EXb0g.q8RfLpqZ3l4FXVz5o3EXQwq8mZl2X2y",
+        "role": "user",
+        "isActive": true,
+        "profileCompleted": true,
+        "createdAt": {
+            "$date": "2024-03-25T00:00:00.000Z"
+        },
+        "preferences": {
+            "notifications": true,
+            "theme": "system",
+            "reminderTime": "09:00"
+        }
+    },
+    {
+        "name": "Christopher Brown",
+        "email": "chris@example.com",
+        "password": "$2a$10$LGMp8A0.kz5LS3o7EXb0g.q8RfLpqZ3l4FXVz5o3EXQwq8mZl2X2y",
+        "role": "user",
+        "isActive": true,
+        "profileCompleted": false,
+        "createdAt": {
+            "$date": "2024-04-01T00:00:00.000Z"
+        },
+        "preferences": {
+            "notifications": false,
+            "theme": "dark",
+            "reminderTime": "08:30"
+        }
+    },
+    {
+        "name": "Maria Garcia",
+        "email": "maria@example.com",
+        "password": "$2a$10$LGMp8A0.kz5LS3o7EXb0g.q8RfLpqZ3l4FXVz5o3EXQwq8mZl2X2y",
+        "role": "user",
+        "isActive": true,
+        "profileCompleted": true,
+        "createdAt": {
+            "$date": "2024-04-05T00:00:00.000Z"
+        },
+        "preferences": {
+            "notifications": true,
+            "theme": "light",
+            "reminderTime": "06:30"
+        }
+    }
+]

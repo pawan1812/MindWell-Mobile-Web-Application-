@@ -1,0 +1,197 @@
+[
+    {
+        "userId": "user_id_placeholder",
+        "stressLevel": 3,
+        "mood": "calm",
+        "note": "Morning meditation helped start the day peacefully",
+        "date": "2024-01-01T09:00:00.000Z",
+        "triggers": [
+            "work",
+            "morning routine"
+        ],
+        "activities": [
+            "meditation",
+            "deep breathing"
+        ]
+    },
+    {
+        "userId": "user_id_placeholder",
+        "stressLevel": 5,
+        "mood": "neutral",
+        "note": "Regular workday, nothing special",
+        "date": "2024-01-02T12:00:00.000Z",
+        "triggers": [
+            "work"
+        ],
+        "activities": []
+    },
+    {
+        "userId": "user_id_placeholder",
+        "stressLevel": 7,
+        "mood": "anxious",
+        "note": "Big presentation at work tomorrow, feeling nervous",
+        "date": "2024-01-03T18:00:00.000Z",
+        "triggers": [
+            "work",
+            "presentation"
+        ],
+        "activities": [
+            "exercise"
+        ]
+    },
+    {
+        "userId": "user_id_placeholder",
+        "stressLevel": 8,
+        "mood": "stressed",
+        "note": "Presentation day - high pressure but managed it",
+        "date": "2024-01-04T10:00:00.000Z",
+        "triggers": [
+            "work",
+            "presentation",
+            "deadline"
+        ],
+        "activities": [
+            "deep breathing"
+        ]
+    },
+    {
+        "userId": "user_id_placeholder",
+        "stressLevel": 4,
+        "mood": "calm",
+        "note": "Post-presentation relief, feeling much better",
+        "date": "2024-01-04T17:00:00.000Z",
+        "triggers": [],
+        "activities": [
+            "meditation",
+            "walking"
+        ]
+    },
+    {
+        "userId": "user_id_placeholder",
+        "stressLevel": 2,
+        "mood": "happy",
+        "note": "Weekend vibes! Spent time with family",
+        "date": "2024-01-05T14:00:00.000Z",
+        "triggers": [],
+        "activities": [
+            "family time",
+            "outdoor activities"
+        ]
+    },
+    {
+        "userId": "user_id_placeholder",
+        "stressLevel": 3,
+        "mood": "happy",
+        "note": "Lazy Sunday, well-rested",
+        "date": "2024-01-06T11:00:00.000Z",
+        "triggers": [],
+        "activities": [
+            "reading",
+            "rest"
+        ]
+    },
+    {
+        "userId": "user_id_placeholder",
+        "stressLevel": 6,
+        "mood": "anxious",
+        "note": "Monday blues, lots of emails to catch up on",
+        "date": "2024-01-07T09:30:00.000Z",
+        "triggers": [
+            "work",
+            "emails"
+        ],
+        "activities": []
+    },
+    {
+        "userId": "user_id_placeholder",
+        "stressLevel": 5,
+        "mood": "neutral",
+        "note": "Getting back into the work rhythm",
+        "date": "2024-01-08T16:00:00.000Z",
+        "triggers": [
+            "work"
+        ],
+        "activities": [
+            "meditation"
+        ]
+    },
+    {
+        "userId": "user_id_placeholder",
+        "stressLevel": 4,
+        "mood": "hopeful",
+        "note": "Made progress on a difficult project",
+        "date": "2024-01-09T15:00:00.000Z",
+        "triggers": [
+            "work"
+        ],
+        "activities": [
+            "exercise",
+            "accomplishment"
+        ]
+    },
+    {
+        "userId": "user_id_placeholder",
+        "stressLevel": 6,
+        "mood": "tired",
+        "note": "Long day, couldn't sleep well last night",
+        "date": "2024-01-10T20:00:00.000Z",
+        "triggers": [
+            "sleep",
+            "fatigue"
+        ],
+        "activities": [
+            "rest"
+        ]
+    },
+    {
+        "userId": "user_id_placeholder",
+        "stressLevel": 3,
+        "mood": "calm",
+        "note": "Better sleep, feeling refreshed",
+        "date": "2024-01-11T08:00:00.000Z",
+        "triggers": [],
+        "activities": [
+            "good sleep",
+            "morning routine"
+        ]
+    },
+    {
+        "userId": "user_id_placeholder",
+        "stressLevel": 2,
+        "mood": "happy",
+        "note": "Friday! Looking forward to the weekend",
+        "date": "2024-01-12T17:00:00.000Z",
+        "triggers": [],
+        "activities": [
+            "exercise",
+            "social plans"
+        ]
+    },
+    {
+        "userId": "user_id_placeholder",
+        "stressLevel": 1,
+        "mood": "happy",
+        "note": "Perfect Saturday, spent time outdoors",
+        "date": "2024-01-13T15:00:00.000Z",
+        "triggers": [],
+        "activities": [
+            "hiking",
+            "nature",
+            "exercise"
+        ]
+    },
+    {
+        "userId": "user_id_placeholder",
+        "stressLevel": 4,
+        "mood": "neutral",
+        "note": "Sunday evening, preparing for the week ahead",
+        "date": "2024-01-14T19:00:00.000Z",
+        "triggers": [
+            "anticipation"
+        ],
+        "activities": [
+            "planning",
+            "meditation"
+        ]
+    }
+]
